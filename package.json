@@ -1,0 +1,14 @@
+{
+  "name": "voting-dapp",
+  "version": "1.0.0",
+  "description": "Simple decentralized voting dApp (Remix + React + Ethers)",
+  "scripts": {
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "frontend:preview": "cd frontend && npm run preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
